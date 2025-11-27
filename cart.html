@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart | Tech Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <div class="cart-page">
+        <header class="cart-header">
+            <h1>🛒 Your Cart</h1>
+            <button class="back-btn" onclick="window.location.href='project.html'">← Continue Shopping</button>
+        </header>
+
+        <main class="cart-content">
+            <section class="cart-items-section">
+                <div id="cart-items" class="cart-items-list"></div>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>Order Summary</h2>
+                <p class="summary-line">
+                    <span>Items</span>
+                    <span id="summary-items">0</span>
+                </p>
+                <p class="summary-line total-line">
+                    <span>Total</span>
+                    <span id="cart-total">₹0</span>
+                </p>
+                <button id="checkout-cart-btn" class="checkout-btn">Proceed to Payment</button>
+            </aside>
+        </main>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

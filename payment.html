@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment | Tech Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    <div class="payment-container">
+        <h1>Tech Store Payment</h1>
+
+        <div class="payment-layout">
+            <div class="summary-card">
+                <h2>Order Summary</h2>
+                <p id="order-amount">Total: ₹0</p>
+                <p class="summary-note">You are about to pay for items in your cart.</p>
+            </div>
+
+            <form id="payment-form" class="payment-form">
+                <h2>Payment Details</h2>
+
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="you@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Billing Address</label>
+                    <textarea id="address" rows="3" required placeholder="House no, street, city, pincode"></textarea>
+                </div>
+
+                <h3>Card Information</h3>
+
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" maxlength="19" required placeholder="1234 5678 9012 3456">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry">Expiry Date</label>
+                        <input type="text" id="expiry" maxlength="5" required placeholder="MM/YY">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="password" id="cvv" maxlength="3" required placeholder="123">
+                    </div>
+                </div>
+
+                <button type="submit" class="pay-btn">Pay Now</button>
+                <p class="demo-warning">
+                    ⚠️ This is a demo payment page. No real money is charged.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="payment.js"></script>
+</body>
+</html>
